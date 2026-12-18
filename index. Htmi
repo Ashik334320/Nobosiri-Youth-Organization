@@ -1,0 +1,1134 @@
+```html
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>নবসিঁড়ি যুব সংগঠন | গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জ</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts for Crisp Bangla Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+                        heading: ['"Noto Sans Bengali"', '"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#D9232E',
+                            redDark: '#B01822',
+                            gold: '#FACC15',
+                            amber: '#F59E0B',
+                            green: '#15803D',
+                            navy: '#1E3A8A',
+                            teal: '#0F766E',
+                            sky: '#0284C7'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+        }
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image: radial-gradient(#D9232E15 1px, transparent 1px), radial-gradient(#FACC1525 1px, #ffffff 1px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+        .logo-shadow {
+            filter: drop-shadow(0 12px 24px rgba(217, 35, 46, 0.18));
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D9232E;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- Top Notice Bar -->
+    <div class="bg-gradient-to-r from-brand-navy via-brand-teal to-brand-green text-white text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <div class="flex items-center gap-2 font-medium">
+                <i class="fa-solid fa-location-dot text-brand-gold"></i>
+                <span>গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জ | স্থাপিতঃ ২০২৪ ইং</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="hidden md:inline text-amber-200 font-semibold">"সকলের তরে সকলে আমরা, প্রত্যেকে মোরা পরের তরে"</span>
+                <button onclick="openCustomizer()" class="bg-white/20 hover:bg-white/30 text-white px-2.5 py-0.5 rounded-full text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer">
+                    <i class="fa-solid fa-image"></i> লোগো আপলোড ও এডিট
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo & Title -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div id="nav-logo-container" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden flex-shrink-0 border-2 border-brand-red/20 bg-white shadow-sm group-hover:scale-105 transition-transform">
+                        <!-- Default SVG Logo -->
+                        <svg viewBox="0 0 300 300" class="w-full h-full default-org-svg" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="150" cy="140" r="125" fill="#D9232E"/>
+                            <circle cx="150" cy="140" r="92" fill="#FEF08A"/>
+                            <circle cx="150" cy="140" r="78" fill="#FACC15"/>
+                            <!-- Rays -->
+                            <g stroke="#F59E0B" stroke-width="2" opacity="0.45">
+                                <line x1="150" y1="50" x2="150" y2="140"/><line x1="90" y1="75" x2="150" y2="140"/>
+                                <line x1="210" y1="75" x2="150" y2="140"/><line x1="70" y1="130" x2="150" y2="140"/>
+                                <line x1="230" y1="130" x2="150" y2="140"/>
+                            </g>
+                            <!-- Top Star -->
+                            <polygon points="150,62 155,75 168,75 157,83 161,96 150,88 139,96 143,83 132,75 145,75" fill="#EA580C"/>
+                            <!-- 4 Youth Figures -->
+                            <circle cx="105" cy="122" r="8" fill="#1E3A8A"/>
+                            <path d="M95,165 L100,135 L138,95 L142,100 L114,138 L118,165 L110,165 L106,148 L101,165 Z" fill="#1E3A8A"/>
+                            <circle cx="132" cy="122" r="8" fill="#D9232E"/>
+                            <path d="M122,165 L126,135 L144,98 L149,100 L138,138 L142,165 L135,165 L132,148 L128,165 Z" fill="#D9232E"/>
+                            <circle cx="168" cy="122" r="8" fill="#15803D"/>
+                            <path d="M178,165 L174,135 L156,98 L151,100 L162,138 L158,165 L165,165 L168,148 L172,165 Z" fill="#15803D"/>
+                            <circle cx="195" cy="122" r="8" fill="#0284C7"/>
+                            <path d="M205,165 L200,135 L162,95 L158,100 L186,138 L182,165 L190,165 L194,148 L199,165 Z" fill="#0284C7"/>
+                            <!-- Steps -->
+                            <rect x="85" y="165" width="130" height="10" fill="#CBD5E1"/>
+                            <rect x="76" y="175" width="148" height="11" fill="#94A3B8"/>
+                            <rect x="68" y="186" width="164" height="12" fill="#64748B"/>
+                            <!-- Side Stars -->
+                            <polygon points="42,145 45,152 52,152 46,157 48,164 42,159 36,164 38,157 32,152 39,152" fill="#FFFFFF"/>
+                            <polygon points="258,145 261,152 268,152 262,157 264,164 258,159 252,164 254,157 248,152 255,152" fill="#FFFFFF"/>
+                            <!-- Bottom Ribbon -->
+                            <path d="M20,245 L65,255 L65,280 L15,270 L28,258 Z" fill="#0F766E"/>
+                            <path d="M280,245 L235,255 L235,280 L285,270 L272,258 Z" fill="#0F766E"/>
+                            <rect x="52" y="252" width="196" height="32" rx="4" fill="#D9232E" stroke="#0F766E" stroke-width="3"/>
+                            <text x="150" y="273" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">গনমানপুরুয়া, হোসেনপুর</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-lg sm:text-xl font-extrabold text-brand-red leading-tight tracking-tight" data-editable="orgName">নবসিঁড়ি যুব সংগঠন</span>
+                        <span class="block text-xs text-slate-500 font-medium">গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জ</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-6 text-[15px] font-semibold text-slate-700">
+                    <a href="#home" class="hover:text-brand-red transition">হোম</a>
+                    <a href="#about" class="hover:text-brand-red transition">আমাদের সম্পর্কে</a>
+                    <a href="#activities" class="hover:text-brand-red transition">কার্যক্রম</a>
+                    <a href="#committee" class="hover:text-brand-red transition">কার্যনির্বাহী কমিটি</a>
+                    <a href="#join" class="hover:text-brand-red transition">সদস্য হন</a>
+                    <a href="#contact" class="hover:text-brand-red transition">যোগাযোগ</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="openDonateModal()" class="bg-gradient-to-r from-brand-red to-rose-600 hover:from-brand-redDark hover:to-rose-700 text-white font-bold px-5 py-2.5 rounded-full shadow-md shadow-red-500/20 hover:shadow-lg transition flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                        <span>অনুদান দিন</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-brand-red">হোম</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-brand-red">আমাদের সম্পর্কে</a>
+            <a href="#activities" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-brand-red">কার্যক্রমসমূহ</a>
+            <a href="#committee" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-brand-red">কার্যনির্বাহী কমিটি</a>
+            <a href="#join" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-brand-red">সদস্য হওয়ার আবেদন</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-red-50 hover:text-brand-red">যোগাযোগ</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <button onclick="toggleMobileMenu(); openDonateModal();" class="w-full bg-brand-red text-white font-bold py-3 rounded-xl shadow flex justify-center items-center gap-2">
+                    <i class="fa-solid fa-hand-holding-heart"></i> অনুদান দিন
+                </button>
+                <button onclick="toggleMobileMenu(); openCustomizer();" class="w-full bg-slate-100 text-slate-800 font-semibold py-2.5 rounded-xl flex justify-center items-center gap-2">
+                    <i class="fa-solid fa-upload"></i> আপনার আসল লোগো বসান
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern relative overflow-hidden pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-200/70">
+        <!-- Decorative Blobs -->
+        <div class="absolute -top-24 -left-24 w-72 h-72 bg-brand-gold/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -right-24 w-80 h-80 bg-brand-red/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                
+                <!-- Left Column: Text & CTA -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 text-amber-900 px-4 py-1.5 rounded-full text-sm font-bold shadow-sm">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-red animate-pulse"></span>
+                        <span>স্থাপিতঃ ২০২৪ ইং • অরাজনৈতিক ও সেবামূলক যুব সংগঠন</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+                        <span class="text-brand-red block sm:inline">নবসিঁড়ি</span> যুব সংগঠন
+                    </h1>
+
+                    <blockquote class="bg-white/90 border-l-4 border-brand-red p-4 sm:p-5 rounded-r-2xl shadow-sm max-w-2xl mx-auto lg:mx-0">
+                        <p class="text-lg sm:text-2xl font-bold text-slate-800 italic">
+                            “সকলের তরে সকলে আমরা, প্রত্যেকে মোরা পরের তরে”
+                        </p>
+                        <footer class="text-sm text-brand-teal font-semibold mt-1">
+                            — গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জ
+                        </footer>
+                    </blockquote>
+
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        তারুণ্যের অদম্য শক্তি ও একতাকে কাজে লাগিয়ে একটি সুন্দর, মাদকমুক্ত, শিক্ষিত ও মানবিক সমাজ গড়ার প্রত্যয়ে ২০২৪ সালে যাত্রা শুরু করে <strong>নবসিঁড়ি যুব সংগঠন</strong>। আর্তমানবতার সেবায় আমরা সর্বদা অঙ্গীকারবদ্ধ।
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#join" class="w-full sm:w-auto px-7 py-3.5 bg-brand-red hover:bg-brand-redDark text-white font-bold rounded-full shadow-lg shadow-red-600/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-base">
+                            <i class="fa-solid fa-user-plus"></i>
+                            <span>সদস্য হিসেবে যুক্ত হন</span>
+                        </a>
+                        <a href="#activities" class="w-full sm:w-auto px-7 py-3.5 bg-white hover:bg-slate-50 text-slate-800 border-2 border-slate-200 hover:border-brand-teal font-bold rounded-full transition flex items-center justify-center gap-2 text-base">
+                            <i class="fa-solid fa-hands-holding-circle text-brand-teal"></i>
+                            <span>আমাদের কার্যক্রম দেখুন</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Organization Emblem Showcase -->
+                <div class="lg:col-span-5 flex flex-col items-center justify-center">
+                    <div class="relative group">
+                        <!-- Glowing Ring -->
+                        <div class="absolute -inset-3 bg-gradient-to-tr from-brand-red via-brand-gold to-brand-teal rounded-full opacity-25 blur-xl group-hover:opacity-40 transition duration-500"></div>
+                        
+                        <!-- Logo Container -->
+                        <div id="hero-logo-container" class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-white p-3 shadow-2xl border-4 border-white flex items-center justify-center overflow-hidden logo-shadow">
+                            <!-- Detailed Emblem SVG matching the user's logo -->
+                            <svg viewBox="0 0 400 400" class="w-full h-full default-org-svg" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <path id="topArc" d="M 52,190 A 148,148 0 1,1 348,190" />
+                                    <path id="bottomArc" d="M 62,215 A 142,142 0 0,0 338,215" />
+                                    <radialGradient id="sunGlow" cx="50%" cy="45%" r="55%">
+                                        <stop offset="0%" stop-color="#FEF9C3"/>
+                                        <stop offset="55%" stop-color="#FACC15"/>
+                                        <stop offset="100%" stop-color="#F59E0B"/>
+                                    </radialGradient>
+                                </defs>
+                                
+                                <!-- Outer Red Circle -->
+                                <circle cx="200" cy="188" r="168" fill="#D9232E" stroke="#B91C1C" stroke-width="3"/>
+                                <!-- Inner Sun Circle -->
+                                <circle cx="200" cy="188" r="120" fill="url(#sunGlow)" stroke="#FDE047" stroke-width="2"/>
+                                
+                                <!-- Sun Rays -->
+                                <g stroke="#F59E0B" stroke-width="2.5" opacity="0.4">
+                                    <line x1="200" y1="72" x2="200" y2="188"/>
+                                    <line x1="145" y1="85" x2="200" y2="188"/>
+                                    <line x1="255" y1="85" x2="200" y2="188"/>
+                                    <line x1="105" y1="125" x2="200" y2="188"/>
+                                    <line x1="295" y1="125" x2="200" y2="188"/>
+                                    <line x1="88" y1="175" x2="200" y2="188"/>
+                                    <line x1="312" y1="175" x2="200" y2="188"/>
+                                </g>
+
+                                <!-- Motto Text along Top Arc -->
+                                <text fill="#FFFFFF" font-size="18.5" font-weight="700" letter-spacing="0.5">
+                                    <textPath href="#topArc" startOffset="50%" text-anchor="middle">
+                                        সকলের তরে সকলে আমরা, প্রত্যেকে মোরা পরের তরে
+                                    </textPath>
+                                </text>
+
+                                <!-- Organization Name along Bottom Arc -->
+                                <text fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="1">
+                                    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">
+                                        নবসিঁড়ি যুব সংগঠন
+                                    </textPath>
+                                </text>
+
+                                <!-- Center Star -->
+                                <polygon points="200,82 206,99 224,99 210,110 215,127 200,116 185,127 190,110 176,99 194,99" fill="#EA580C"/>
+
+                                <!-- 4 Unity Youth Figures -->
+                                <!-- Left Navy Figure -->
+                                <circle cx="142" cy="162" r="10" fill="#1E3A8A"/>
+                                <path d="M126,225 L134,180 L186,125 L191,130 L152,182 L158,225 L148,225 L142,198 L135,225 Z" fill="#1E3A8A"/>
+                                
+                                <!-- Center-Left Red Figure -->
+                                <circle cx="176" cy="162" r="10" fill="#D9232E"/>
+                                <path d="M162,225 L168,180 L193,128 L198,130 L184,182 L189,225 L180,225 L176,198 L171,225 Z" fill="#D9232E"/>
+                                
+                                <!-- Center-Right Green Figure -->
+                                <circle cx="224" cy="162" r="10" fill="#15803D"/>
+                                <path d="M238,225 L232,180 L207,128 L202,130 L216,182 L211,225 L220,225 L224,198 L229,225 Z" fill="#15803D"/>
+                                
+                                <!-- Right Sky-Blue Figure -->
+                                <circle cx="258" cy="162" r="10" fill="#0284C7"/>
+                                <path d="M274,225 L266,180 L214,125 L209,130 L248,182 L242,225 L252,225 L258,198 L265,225 Z" fill="#0284C7"/>
+
+                                <!-- Three Steps (নবসিঁড়ি) -->
+                                <rect x="115" y="225" width="170" height="13" fill="#CBD5E1"/>
+                                <rect x="103" y="238" width="194" height="14" fill="#94A3B8"/>
+                                <rect x="92" y="252" width="216" height="15" fill="#64748B"/>
+
+                                <!-- Established Year -->
+                                <text x="200" y="284" font-size="14" font-weight="700" fill="#1E293B" text-anchor="middle">স্থাপিতঃ ২০২৪ ইং</text>
+
+                                <!-- Left & Right White Stars -->
+                                <polygon points="56,195 60,205 71,205 62,211 65,221 56,215 47,221 50,211 41,205 52,205" fill="#FFFFFF"/>
+                                <polygon points="344,195 348,205 359,205 350,211 353,221 344,215 335,221 338,211 329,205 340,205" fill="#FFFFFF"/>
+
+                                <!-- Bottom Teal Ribbon Tails -->
+                                <path d="M22,325 L82,338 L82,374 L16,360 L34,342 Z" fill="#0F766E"/>
+                                <path d="M378,325 L318,338 L318,374 L384,360 L366,342 Z" fill="#0F766E"/>
+                                
+                                <!-- Bottom Red Address Banner -->
+                                <rect x="65" y="335" width="270" height="44" rx="4" fill="#D9232E" stroke="#0F766E" stroke-width="4"/>
+                                <text x="200" y="363" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জ।</text>
+                            </svg>
+                        </div>
+
+                        <!-- Quick Upload Badge Button on Hero Logo -->
+                        <button onclick="openCustomizer()" title="আপনার মোবাইলে থাকা আসল লোগো ছবিটি আপলোড করুন" class="absolute bottom-2 right-2 bg-slate-900/90 hover:bg-brand-red text-white text-xs font-bold px-3.5 py-2 rounded-full shadow-lg flex items-center gap-1.5 transition cursor-pointer border border-white/20">
+                            <i class="fa-solid fa-camera"></i>
+                            <span>লোগো পরিবর্তন</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Counter Strip -->
+    <section class="bg-gradient-to-r from-brand-navy via-slate-900 to-brand-teal text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-brand-gold/20 text-brand-gold flex items-center justify-center text-2xl">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white counter" data-target="85">০</div>
+                    <div class="text-sm text-slate-300 font-medium mt-1">সক্রিয় স্বেচ্ছাসেবী</div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center text-2xl">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white counter" data-target="120">০</div>
+                    <div class="text-sm text-slate-300 font-medium mt-1">ব্যাগ রক্তদান সম্পন্ন</div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white counter" data-target="500">০</div>
+                    <div class="text-sm text-slate-300 font-medium mt-1">বৃক্ষরোপণ কর্মসূচি</div>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                    <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center text-2xl">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <div class="text-3xl sm:text-4xl font-extrabold text-white counter" data-target="350">০</div>
+                    <div class="text-sm text-slate-300 font-medium mt-1">উপকৃত অসহায় পরিবার</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-red font-bold text-sm uppercase tracking-wider bg-red-50 px-3.5 py-1 rounded-full">আমাদের পরিচিতি</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">নবসিঁড়ি যুব সংগঠনের গল্প</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    একতা, শৃঙ্খলা ও মানবতার মেলবন্ধনে গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জের তরুণদের একটি স্বপ্নের প্ল্যাটফর্ম।
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                <!-- Left Info Card -->
+                <div class="space-y-6">
+                    <div class="bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3 flex items-center gap-2.5">
+                            <span class="w-9 h-9 rounded-xl bg-brand-red text-white flex items-center justify-center text-base">
+                                <i class="fa-solid fa-flag"></i>
+                            </span>
+                            প্রতিষ্ঠার পটভূমি (২০২৪ ইং)
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed mb-4">
+                            <strong>“সকলের তরে সকলে আমরা, প্রত্যেকে মোরা পরের তরে”</strong> — এই চিরন্তন মানবিক আদর্শকে বুকে ধারণ করে ২০২৪ সালে কিশোরগঞ্জ জেলার হোসেনপুর উপজেলার গনমানপুরুয়া গ্রামের একঝাঁক উদ্যমী তরুণের হাত ধরে প্রতিষ্ঠিত হয় <strong>নবসিঁড়ি যুব সংগঠন</strong>।
+                        </p>
+                        <p class="text-slate-600 leading-relaxed">
+                            আমাদের লোগোর চারটি রঙিন মানবমূর্তি যেমন ঐক্য ও ভ্রাতৃত্বের প্রতীক, তেমনি নিচের সিঁড়িগুলো সমাজকে ধাপে ধাপে উন্নতির শিখরে নিয়ে যাওয়ার অঙ্গীকার বহন করে।
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+                            <div class="w-10 h-10 rounded-xl bg-brand-green text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-1">আমাদের লক্ষ্য</h4>
+                            <p class="text-sm text-slate-600">সমাজের অসহায় মানুষের পাশে দাঁড়ানো, জরুরি রক্তের জোগান দেওয়া এবং তরুণদের সামাজিক কাজে সম্পৃক্ত করা।</p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200">
+                            <div class="w-10 h-10 rounded-xl bg-brand-amber text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-eye"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-1">আমাদের উদ্দেশ্য</h4>
+                            <p class="text-sm text-slate-600">মাদকমুক্ত সমাজ গঠন, শিক্ষার প্রসার, পরিবেশের ভারসাম্য রক্ষা ও ক্রীড়া-সংস্কৃতির বিকাশ সাধন।</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Feature List -->
+                <div class="bg-gradient-to-br from-brand-navy to-slate-900 text-white p-8 sm:p-10 rounded-3xl shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-40 h-40 bg-brand-gold/10 rounded-full -mr-16 -mt-16"></div>
+                    <h3 class="text-2xl font-bold mb-6 text-brand-gold">কেন নবসিঁড়ি যুব সংগঠন অনন্য?</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-full bg-brand-green flex items-center justify-center flex-shrink-0 mt-0.5 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-base">সম্পূর্ণ অরাজনৈতিক ও অলাভজনক</h4>
+                                <p class="text-sm text-slate-300">দল-মত নির্বিশেষে কেবল মানবকল্যাণ ও এলাকার উন্নয়নে নিবেদিত।</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-full bg-brand-red flex items-center justify-center flex-shrink-0 mt-0.5 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-base">২৪/৭ জরুরি রক্তদান নেটওয়ার্ক</h4>
+                                <p class="text-sm text-slate-300">হোসেনপুর ও কিশোরগঞ্জের যেকোনো হাসপাতালে জরুরি মুহূর্তে রক্তদাতা ব্যবস্থা করা।</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-full bg-brand-amber flex items-center justify-center flex-shrink-0 mt-0.5 text-xs text-slate-900">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-base">স্বচ্ছ তহবিল ও হিসাব ব্যবস্থা</h4>
+                                <p class="text-sm text-slate-300">সদস্যদের চাঁদা ও শুভাকাঙ্ক্ষীদের অনুদানের প্রতিটি টাকার স্বচ্ছ হিসাব সংরক্ষণ।</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-full bg-brand-sky flex items-center justify-center flex-shrink-0 mt-0.5 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-base">দুর্যোগ ও শীতে মানবিক সহায়তা</h4>
+                                <p class="text-sm text-slate-300">শীতার্তদের মাঝে কম্বল বিতরণ, ঈদ উপহার ও দরিদ্র শিক্ষার্থীদের শিক্ষা উপকরণ প্রদান।</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-teal font-bold text-sm uppercase tracking-wider bg-teal-50 px-3.5 py-1 rounded-full">আমাদের কর্মকাণ্ড</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">সামাজিক ও মানবিক কার্যক্রমসমূহ</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    প্রতিষ্ঠার পর থেকে আমাদের সদস্যরা নিয়মিতভাবে এলাকার উন্নয়নে নানাবিধ সেবামূলক কর্মসূচি পরিচালনা করে আসছে।
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Activity 1 -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-red-50 text-brand-red group-hover:bg-brand-red group-hover:text-white transition flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">স্বেচ্ছায় রক্তদান ও ব্লাড ক্যাম্প</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        মুমূর্ষু রোগীদের জীবন বাঁচাতে আমাদের রয়েছে সক্রিয় ব্লাড ডোনার টিম। এছাড়াও নিয়মিত বিনামূল্যে রক্তের গ্রুপ নির্ণয় ক্যাম্পেইন আয়োজন করা হয়।
+                    </p>
+                    <span class="inline-flex items-center text-xs font-bold text-brand-red bg-red-50 px-3 py-1 rounded-full">
+                        জরুরি সেবা • ৩৬৫ দিন
+                    </span>
+                </div>
+
+                <!-- Activity 2 -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-brand-green group-hover:bg-brand-green group-hover:text-white transition flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">সবুজায়ন ও বৃক্ষরোপণ কর্মসূচি</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        পরিবেশের ভারসাম্য রক্ষা ও জলবায়ু পরিবর্তন মোকাবিলায় গনমানপুরুয়া ও আশপাশের রাস্তার ধারে, শিক্ষাপ্রতিষ্ঠানে ফলজ ও বনজ বৃক্ষরোপণ।
+                    </p>
+                    <span class="inline-flex items-center text-xs font-bold text-brand-green bg-emerald-50 px-3 py-1 rounded-full">
+                        পরিবেশ রক্ষা • বর্ষাকালীন উদ্যোগ
+                    </span>
+                </div>
+
+                <!-- Activity 3 -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 text-brand-amber group-hover:bg-brand-amber group-hover:text-white transition flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">শীতবস্ত্র ও ঈদ উপহার বিতরণ</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        প্রচণ্ড শীতে অসহায় ও দুস্থ মানুষদের মাঝে শীতবস্ত্র বিতরণ এবং পবিত্র ঈদুল ফিতর ও ঈদুল আযহায় দরিদ্র পরিবারের মাঝে খাদ্যসামগ্রী পৌঁছে দেওয়া।
+                    </p>
+                    <span class="inline-flex items-center text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full">
+                        মানবিক সহায়তা • বাৎসরিক
+                    </span>
+                </div>
+
+                <!-- Activity 4 -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-navy group-hover:bg-brand-navy group-hover:text-white transition flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">শিক্ষা সহায়তা ও মেধাবৃত্তি</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        দরিদ্র ও মেধাবী শিক্ষার্থীদের মাঝে খাতা-কলম, বই ও শিক্ষা উপকরণ বিতরণ এবং কৃতী শিক্ষার্থীদের সংবর্ধনা প্রদান।
+                    </p>
+                    <span class="inline-flex items-center text-xs font-bold text-brand-navy bg-blue-50 px-3 py-1 rounded-full">
+                        শিক্ষা উন্নয়ন • শিক্ষার্থী কল্যাণ
+                    </span>
+                </div>
+
+                <!-- Activity 5 -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-50 text-brand-teal group-hover:bg-brand-teal group-hover:text-white transition flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">ক্রীড়া প্রতিযোগিতা ও সাংস্কৃতিক অনুষ্ঠান</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        যুবসমাজকে মোবাইল আসক্তি ও মাদক থেকে দূরে রাখতে ফুটবল, ক্রিকেট, ব্যাডমিন্টন টুর্নামেন্ট এবং জাতীয় দিবসগুলোতে সাংস্কৃতিক অনুষ্ঠানের আয়োজন।
+                    </p>
+                    <span class="inline-flex items-center text-xs font-bold text-brand-teal bg-teal-50 px-3 py-1 rounded-full">
+                        যুব উন্নয়ন • সুস্থ বিনোদন
+                    </span>
+                </div>
+
+                <!-- Activity 6 -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-50 text-purple-700 group-hover:bg-purple-700 group-hover:text-white transition flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">পরিচ্ছন্নতা ও সামাজিক সচেতনতা</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        এলাকার রাস্তাঘাট, মসজিদ-মাদ্রাসা ও শিক্ষাপ্রতিষ্ঠান আঙিনা পরিষ্কার-পরিচ্ছন্ন রাখা এবং বাল্যবিবাহ ও মাদকবিরোধী সচেতনতামূলক সভা আয়োজন।
+                    </p>
+                    <span class="inline-flex items-center text-xs font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full">
+                        সচেতনতা • পরিচ্ছন্ন গ্রাম
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Committee Section -->
+    <section id="committee" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-brand-red font-bold text-sm uppercase tracking-wider bg-red-50 px-3.5 py-1 rounded-full">নেতৃত্ব ও পরিচালনা</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">কার্যনির্বাহী কমিটি</h2>
+                    <p class="text-slate-600 mt-2">নবসিঁড়ি যুব সংগঠনের নিবেদিতপ্রাণ দায়িত্বশীলবৃন্দ (আপনি ডানপাশের বাটন থেকে নাম পরিবর্তন করতে পারবেন)</p>
+                </div>
+                <button onclick="openCustomizer()" class="self-start md:self-auto bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2 transition cursor-pointer">
+                    <i class="fa-solid fa-pen-to-square text-brand-red"></i> কমিটির নাম এডিট করুন
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Member 1 -->
+                <div class="bg-slate-50 rounded-3xl p-6 text-center border border-slate-200/80 hover:border-brand-red/40 transition shadow-sm">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-tr from-brand-red to-amber-500 p-1 mb-4 shadow">
+                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-brand-red text-3xl font-bold">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <span class="inline-block bg-brand-red text-white text-xs font-bold px-3 py-1 rounded-full mb-2">সভাপতি</span>
+                    <h3 id="display-pres-name" class="text-xl font-bold text-slate-900">মোঃ আরিফুল ইসলাম</h3>
+                    <p id="display-pres-phone" class="text-sm text-slate-500 mt-1">মোবাইল: ০১৭০০-০০০০০০</p>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="bg-slate-50 rounded-3xl p-6 text-center border border-slate-200/80 hover:border-brand-teal/40 transition shadow-sm">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-tr from-brand-teal to-emerald-400 p-1 mb-4 shadow">
+                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-brand-teal text-3xl font-bold">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <span class="inline-block bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded-full mb-2">সাধারণ সম্পাদক</span>
+                    <h3 id="display-sec-name" class="text-xl font-bold text-slate-900">মোঃ তানভীর আহমেদ</h3>
+                    <p id="display-sec-phone" class="text-sm text-slate-500 mt-1">মোবাইল: ০১৮০০-০০০০০০</p>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="bg-slate-50 rounded-3xl p-6 text-center border border-slate-200/80 hover:border-brand-navy/40 transition shadow-sm">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-tr from-brand-navy to-sky-400 p-1 mb-4 shadow">
+                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-brand-navy text-3xl font-bold">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                    </div>
+                    <span class="inline-block bg-brand-navy text-white text-xs font-bold px-3 py-1 rounded-full mb-2">সাংগঠনিক সম্পাদক</span>
+                    <h3 id="display-orgsec-name" class="text-xl font-bold text-slate-900">মোঃ রাকিবুল হাসান</h3>
+                    <p id="display-orgsec-phone" class="text-sm text-slate-500 mt-1">মোবাইল: ০১৯০০-০০০০০০</p>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="bg-slate-50 rounded-3xl p-6 text-center border border-slate-200/80 hover:border-brand-green/40 transition shadow-sm">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-tr from-brand-green to-lime-500 p-1 mb-4 shadow">
+                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-brand-green text-3xl font-bold">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                    </div>
+                    <span class="inline-block bg-brand-green text-white text-xs font-bold px-3 py-1 rounded-full mb-2">কোষাধ্যক্ষ</span>
+                    <h3 id="display-treas-name" class="text-xl font-bold text-slate-900">মোঃ সাকিব আল হাসান</h3>
+                    <p id="display-treas-phone" class="text-sm text-slate-500 mt-1">মোবাইল: ০১৬০০-০০০০০০</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Registration & Donation Split Section -->
+    <section id="join" class="py-16 lg:py-24 bg-gradient-to-b from-slate-50 to-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Left 7 Cols: Membership Form -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 shadow-lg border border-slate-200/80">
+                    <div class="mb-6">
+                        <span class="text-brand-green font-bold text-xs uppercase tracking-wider bg-emerald-50 px-3 py-1 rounded-full">সদস্যপদ আবেদন</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">নবসিঁড়ি যুব সংগঠনের সদস্য হন</h2>
+                        <p class="text-slate-600 text-sm mt-1">সমাজসেবায় অংশ নিতে নিচের ফর্মটি পূরণ করে আপনার আবেদন জমা দিন।</p>
+                    </div>
+
+                    <form id="member-form" onsubmit="handleMemberSubmit(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">আবেদনকারীর পূর্ণ নাম *</label>
+                                <input type="text" id="m-name" required placeholder="যেমন: মোঃ নাজমুল হাসান" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-red focus:ring-2 focus:ring-red-100 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">পিতার নাম *</label>
+                                <input type="text" id="m-father" required placeholder="পিতার নাম লিখুন" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-red focus:ring-2 focus:ring-red-100 outline-none transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">মোবাইল নম্বর *</label>
+                                <input type="tel" id="m-phone" required placeholder="০১XXXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-red focus:ring-2 focus:ring-red-100 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">রক্তের গ্রুপ (Blood Group) *</label>
+                                <select id="m-blood" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-red focus:ring-2 focus:ring-red-100 outline-none transition bg-white">
+                                    <option value="">নির্বাচন করুন</option>
+                                    <option value="A+">A+ (এ পজিটিভ)</option>
+                                    <option value="A-">A- (এ নেগেটিভ)</option>
+                                    <option value="B+">B+ (বি পজিটিভ)</option>
+                                    <option value="B-">B- (বি নেগেটিভ)</option>
+                                    <option value="O+">O+ (ও পজিটিভ)</option>
+                                    <option value="O-">O- (ও নেগেটিভ)</option>
+                                    <option value="AB+">AB+ (এবি পজিটিভ)</option>
+                                    <option value="AB-">AB- (এবি নেগেটিভ)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">পেশা / শিক্ষাপ্রতিষ্ঠান</label>
+                                <input type="text" id="m-profession" placeholder="যেমন: শিক্ষার্থী, হোসেনপুর সরকারি কলেজ" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-red focus:ring-2 focus:ring-red-100 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-1">গ্রাম / বর্তমান ঠিকানা *</label>
+                                <input type="text" id="m-address" required value="গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জ" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-brand-red focus:ring-2 focus:ring-red-100 outline-none transition">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-brand-green hover:bg-emerald-800 text-white font-bold py-3.5 rounded-xl shadow-md hover:shadow-lg transition flex items-center justify-center gap-2 text-base cursor-pointer mt-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>সদস্য আবেদন জমা দিন</span>
+                        </button>
+                    </form>
+
+                    <!-- Submission Confirmation Box (Hidden initially) -->
+                    <div id="member-success" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-2xl text-brand-green mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-lg">অভিনন্দন! আপনার আবেদন গৃহীত হয়েছে।</h4>
+                                <p id="member-summary-text" class="text-sm mt-1 text-emerald-800"></p>
+                                <button onclick="resetMemberForm()" class="mt-3 text-xs font-bold underline text-brand-green cursor-pointer">নতুন আরেকটি আবেদন করুন</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right 5 Cols: Donation & Support Card -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-gradient-to-br from-brand-red to-rose-800 text-white rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
+                        <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-white/10 rounded-full"></div>
+                        <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-hand-holding-dollar"></i>
+                        </div>
+                        <h3 class="text-2xl font-extrabold mb-2">মানবিক তহবিলে অনুদান দিন</h3>
+                        <p class="text-rose-100 text-sm leading-relaxed mb-6">
+                            আপনার সামান্য সহযোগিতা একজন অসহায় মানুষের মুখে হাসি ফোটাতে পারে। আমাদের সকল মানবিক কার্যক্রমে আপনিও অংশীদার হতে পারেন।
+                        </p>
+
+                        <div class="space-y-3 bg-black/20 p-4 rounded-2xl backdrop-blur-sm border border-white/10">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs text-rose-200 block">বিকাশ / নগদ (পার্সোনাল)</span>
+                                    <span id="display-donate-number" class="font-mono font-bold text-lg tracking-wide">01700-000000</span>
+                                </div>
+                                <button onclick="copyDonateNumber()" class="bg-white text-brand-red hover:bg-amber-100 font-bold text-xs px-3.5 py-2 rounded-xl transition flex items-center gap-1.5 cursor-pointer shadow">
+                                    <i class="fa-regular fa-copy"></i> কপি করুন
+                                </button>
+                            </div>
+                        </div>
+
+                        <button onclick="openDonateModal()" class="mt-6 w-full bg-brand-gold hover:bg-amber-300 text-slate-900 font-extrabold py-3.5 rounded-xl shadow transition flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-heart text-brand-red"></i>
+                            <span>বিস্তারিত অনুদান মাধ্যম দেখুন</span>
+                        </button>
+                    </div>
+
+                    <!-- Emergency Blood Helpline Card -->
+                    <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm flex items-center gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-red-100 text-brand-red flex items-center justify-center text-2xl flex-shrink-0">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-brand-red uppercase">জরুরি রক্তের প্রয়োজনে</span>
+                            <h4 class="font-bold text-slate-900 text-lg">ব্লাড হেল্পলাইন ডেস্ক</h4>
+                            <p id="display-helpline" class="text-sm text-slate-600 font-semibold">কল করুন: ০১৭০০-০০০০০০ (২৪ ঘণ্টা)</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div id="footer-logo-container" class="w-12 h-12 rounded-full bg-white p-0.5 overflow-hidden flex-shrink-0">
+                            <svg viewBox="0 0 300 300" class="w-full h-full default-org-svg" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="150" cy="150" r="140" fill="#D9232E"/>
+                                <circle cx="150" cy="150" r="100" fill="#FACC15"/>
+                                <polygon points="150,70 156,85 172,85 159,95 164,110 150,100 136,110 141,95 128,85 144,85" fill="#EA580C"/>
+                                <rect x="85" y="185" width="130" height="14" fill="#CBD5E1"/>
+                                <rect x="75" y="199" width="150" height="16" fill="#64748B"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-extrabold text-white">নবসিঁড়ি যুব সংগঠন</h3>
+                            <p class="text-xs text-amber-400">স্থাপিতঃ ২০২৪ ইং</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        “সকলের তরে সকলে আমরা, প্রত্যেকে মোরা পরের তরে” — গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জের একটি অরাজনৈতিক ও স্বেচ্ছাসেবী যুব সংগঠন।
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">দ্রুত লিংক</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-brand-gold transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-brand-red"></i> হোম পেজ</a></li>
+                        <li><a href="#about" class="hover:text-brand-gold transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-brand-red"></i> আমাদের সম্পর্কে</a></li>
+                        <li><a href="#activities" class="hover:text-brand-gold transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-brand-red"></i> কার্যক্রমসমূহ</a></li>
+                        <li><a href="#committee" class="hover:text-brand-gold transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-brand-red"></i> কার্যনির্বাহী কমিটি</a></li>
+                        <li><a href="#join" class="hover:text-brand-gold transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-brand-red"></i> সদস্য হওয়ার আবেদন</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">যোগাযোগের ঠিকানা</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-brand-red mt-1"></i>
+                            <span>গনমানপুরুয়া, হোসেনপুর,<br>কিশোরগঞ্জ, বাংলাদেশ।</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-brand-gold"></i>
+                            <span id="footer-phone">+৮৮০ ১৭০০-০০০০০০</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-brand-teal"></i>
+                            <span id="footer-email">nobosirijubo@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Free Hosting Guide & Social -->
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">ওয়েবসাইট পরিচালনা</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed mb-4">
+                        এই সম্পূর্ণ ওয়েবসাইটটি আপনার আসল লোগো ও তথ্যসহ ডাউনলোড করে <strong>Netlify</strong> বা <strong>GitHub Pages</strong>-এ আজীবন বিনামূল্যে হোস্ট করতে পারবেন।
+                    </p>
+                    <button onclick="downloadStandaloneHTML()" class="w-full bg-brand-teal hover:bg-teal-700 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition flex items-center justify-center gap-2 cursor-pointer shadow">
+                        <i class="fa-solid fa-download"></i>
+                        <span>সম্পূর্ণ ওয়েবসাইট ডাউনলোড (HTML)</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>© ২০২৪-২০২৬ <strong>নবসিঁড়ি যুব সংগঠন</strong> | সর্বস্বত্ব সংরক্ষিত।</p>
+                <p>গনমানপুরুয়া, হোসেনপুর, কিশোরগঞ্জ</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button for Customizer & Logo Upload -->
+    <div class="fixed bottom-5 right-5 z-40">
+        <button onclick="openCustomizer()" class="bg-slate-900 hover:bg-brand-red text-white font-bold px-4 py-3 rounded-full shadow-2xl border-2 border-white/20 flex items-center gap-2 transition transform hover:scale-105 cursor-pointer">
+            <i class="fa-solid fa-wand-magic-sparkles text-brand-gold"></i>
+            <span class="text-xs sm:text-sm">লোগো ও তথ্য এডিট / ডাউনলোড</span>
+        </button>
+    </div>
+
+    <!-- Customizer & Logo Upload Drawer/Modal -->
+    <div id="customizer-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 my-8 relative">
+            <button onclick="closeCustomizer()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-red-100 text-slate-600 hover:text-brand-red flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="flex items-center gap-3 mb-5">
+                <div class="w-11 h-11 rounded-2xl bg-brand-red/10 text-brand-red flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-sliders"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-extrabold text-slate-900">আপনার আসল লোগো ও তথ্য যুক্ত করুন</h3>
+                    <p class="text-xs text-slate-500">পরিবর্তনগুলো সাথে সাথে ওয়েবসাইটে দেখা যাবে এবং ডাউনলোড করলে সেভ থাকবে।</p>
+                </div>
+            </div>
+
+            <div class="space-y-4 max-h-[65vh] overflow-y-auto pr-1">
+                <!-- Logo Upload Box -->
+                <div class="p-4 rounded-2xl bg-amber-50 border-2 border-dashed border-amber-300 text-center">
+                    <label for="logo-file-input" class="cursor-pointer block">
+                        <i class="fa-solid fa-cloud-arrow-up text-3xl text-brand-red mb-2"></i>
+                        <span class="block font-bold text-slate-900 text-sm">আপনার সংগঠনের লোগো ছবিটি (JPG/PNG) সিলেক্ট করুন</span>
+                        <span class="block text-xs text-slate-500 mt-0.5">এখানে ক্লিক করে গ্যালারি থেকে লোগোটি বেছে নিন</span>
+                        <input type="file" id="logo-file-input" accept="image/*" onchange="handleLogoUpload(event)" class="hidden">
+                    </label>
+                </div>
+
+                <!-- Editable Fields -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">সভাপতির নাম</label>
+                        <input type="text" id="edit-pres-name" value="মোঃ আরিফুল ইসলাম" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">সভাপতির মোবাইল</label>
+                        <input type="text" id="edit-pres-phone" value="০১৭০০-০০০০০০" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">সাধারণ সম্পাদকের নাম</label>
+                        <input type="text" id="edit-sec-name" value="মোঃ তানভীর আহমেদ" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">সাধারণ সম্পাদকের মোবাইল</label>
+                        <input type="text" id="edit-sec-phone" value="০১৮০০-০০০০০০" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">সাংগঠনিক সম্পাদকের নাম</label>
+                        <input type="text" id="edit-orgsec-name" value="মোঃ রাকিবুল হাসান" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">কোষাধ্যক্ষের নাম</label>
+                        <input type="text" id="edit-treas-name" value="মোঃ সাকিব আল হাসান" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">বিকাশ / নগদ অনুদান নম্বর</label>
+                        <input type="text" id="edit-donate-num" value="01700-000000" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">ইমেইল ঠিকানা</label>
+                        <input type="text" id="edit-email" value="nobosirijubo@gmail.com" oninput="syncCustomFields()" class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300">
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-200 flex flex-col sm:flex-row gap-3">
+                <button onclick="downloadStandaloneHTML()" class="flex-1 bg-brand-green hover:bg-emerald-800 text-white font-bold py-3 px-4 rounded-xl shadow flex items-center justify-center gap-2 text-sm cursor-pointer">
+                    <i class="fa-solid fa-file-arrow-down"></i>
+                    <span>লোগোসহ ওয়েবসাইট ডাউনলোড করুন (index.html)</span>
+                </button>
+                <button onclick="closeCustomizer()" class="bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 px-5 rounded-xl text-sm cursor-pointer">
+                    সম্পন্ন
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Donation Modal -->
+    <div id="donate-modal" class="hidden fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative text-center">
+            <button onclick="closeDonateModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-red-100 text-slate-600 hover:text-brand-red flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-red-50 text-brand-red flex items-center justify-center text-3xl mb-4">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-slate-900">অনুদান ও সহযোগিতা</h3>
+            <p class="text-sm text-slate-600 mt-1 mb-5">নবসিঁড়ি যুব সংগঠনের মানবিক তহবিলে আপনার অনুদান পাঠাতে নিচের নম্বর ব্যবহার করুন:</p>
+
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3 text-left mb-5">
+                <div class="flex justify-between items-center border-b border-slate-200 pb-2.5">
+                    <div>
+                        <span class="text-xs font-bold text-pink-600 block">bKash (বিকাশ পার্সোনাল)</span>
+                        <span id="modal-bkash-num" class="font-mono font-extrabold text-lg text-slate-900">01700-000000</span>
+                    </div>
+                    <button onclick="copyDonateNumber()" class="bg-pink-600 hover:bg-pink-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg cursor-pointer">কপি</button>
+                </div>
+                <div class="flex justify-between items-center">
+                    <div>
+                        <span class="text-xs font-bold text-orange-600 block">Nagad (নগদ পার্সোনাল)</span>
+                        <span id="modal-nagad-num" class="font-mono font-extrabold text-lg text-slate-900">01700-000000</span>
+                    </div>
+                    <button onclick="copyDonateNumber()" class="bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg cursor-pointer">কপি</button>
+                </div>
+            </div>
+
+            <p class="text-xs text-slate-500">অনুদান পাঠানোর পর রেফারেন্সে আপনার নাম লিখুন অথবা আমাদের হেল্পলাইন নম্বরে এসএমএস করুন।</p>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification (No alert() used) -->
+    <div id="toast-box" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-5 py-3 rounded-full shadow-xl text-sm font-semibold flex items-center gap-2 border border-white/15">
+        <i class="fa-solid fa-circle-check text-brand-gold"></i>
+        <span id="toast-msg">সফলভাবে কপি করা হয়েছে!</span>
+    </div>
+
+    <script>
+        // Store uploaded logo Base64 globally so exported HTML retains it
+        let uploadedLogoBase64 = null;
+
+        // Show custom toast notification
+        function showToast(message) {
+            const toast = document.getElementById('toast-box');
+            const msgEl = document.getElementById('toast-msg');
+            msgEl.textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3200);
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Modal Controls
+        function openCustomizer() {
+            document.getElementById('customizer-modal').classList.remove('hidden');
+        }
+        function closeCustomizer() {
+            document.getElementById('customizer-modal').classList.add('hidden');
+        }
+        function openDonateModal() {
+            document.getElementById('donate-modal').classList.remove('hidden');
+        }
+        function closeDonateModal() {
+            document.getElementById('donate-modal').classList.add('hidden');
+        }
+
+        // Copy Donation Number using execCommand fallback
+        function copyDonateNumber() {
+            const num = document.getElementById('display-donate-number').textContent.trim();
+            const tempInput = document.createElement('input');
+            tempInput.value = num;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('নম্বরটি কপি করা হয়েছে: ' + num);
+            } catch (err) {
+                showToast('নম্বর: ' + num);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Handle User Uploading Their Exact Logo File
+        function handleLogoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                uploadedLogoBase64 = e.target.result;
+                applyLogoToContainers(uploadedLogoBase64);
+                showToast('আপনার আসল লোগোটি সফলভাবে যুক্ত হয়েছে!');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function applyLogoToContainers(imgSrc) {
+            const containers = ['nav-logo-container', 'hero-logo-container', 'footer-logo-container'];
+            containers.forEach(id => {
+                const el = document.getElementById(id);
+                if (el) {
+                    el.innerHTML = `<img src="${imgSrc}" alt="নবসিঁড়ি যুব সংগঠন লোগো" class="w-full h-full object-contain rounded-full">`;
+                }
+            });
+        }
+
+        // Sync Editable Committee & Contact Fields Live
+        function syncCustomFields() {
+            const presName = document.getElementById('edit-pres-name').value;
+            const presPhone = document.getElementById('edit-pres-phone').value;
+            const secName = document.getElementById('edit-sec-name').value;
+            const secPhone = document.getElementById('edit-sec-phone').value;
+            const orgSecName = document.getElementById('edit-orgsec-name').value;
+            const treasName = document.getElementById('edit-treas-name').value;
+            const donateNum = document.getElementById('edit-donate-num').value;
+            const email = document.getElementById('edit-email').value;
+
+            document.getElementById('display-pres-name').textContent = presName;
+            document.getElementById('display-pres-phone').textContent = 'মোবাইল: ' + presPhone;
+            document.getElementById('display-sec-name').textContent = secName;
+            document.getElementById('display-sec-phone').textContent = 'মোবাইল: ' + secPhone;
+            document.getElementById('display-orgsec-name').textContent = orgSecName;
+            document.getElementById('display-treas-name').textContent = treasName;
+
+            document.getElementById('display-donate-number').textContent = donateNum;
+            document.getElementById('modal-bkash-num').textContent = donateNum;
+            document.getElementById('modal-nagad-num').textContent = donateNum;
+            document.getElementById('display-helpline').textContent = 'কল করুন: ' + presPhone + ' (২৪ ঘণ্টা)';
+            document.getElementById('footer-phone').textContent = presPhone;
+            document.getElementById('footer-email').textContent = email;
+        }
+
+        // Membership Registration Form Handler
+        function handleMemberSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('m-name').value.trim();
+            const blood = document.getElementById('m-blood').value;
+            const phone = document.getElementById('m-phone').value.trim();
+
+            const summaryText = `ধন্যবাদ ${name} (রক্তের গ্রুপ: ${blood}, মোবাইল: ${phone})। নবসিঁড়ি যুব সংগঠনের কার্যনির্বাহী কমিটি শীঘ্রই আপনার সাথে যোগাযোগ করবে।`;
+            document.getElementById('member-summary-text').textContent = summaryText;
+            document.getElementById('member-form').classList.add('hidden');
+            document.getElementById('member-success').classList.remove('hidden');
+            showToast('সদস্য আবেদন সফলভাবে জমা হয়েছে!');
+        }
+
+        function resetMemberForm() {
+            document.getElementById('member-form').reset();
+            document.getElementById('member-form').classList.remove('hidden');
+            document.getElementById('member-success').classList.add('hidden');
+        }
+
+        // Download Standalone Single-File HTML (with uploaded logo & edited info baked in)
+        function downloadStandaloneHTML() {
+            // Ensure modals are closed before cloning DOM
+            closeCustomizer();
+            closeDonateModal();
+
+            const docClone = document.documentElement.cloneNode(true);
+            const htmlContent = '<!DOCTYPE html>\n' + docClone.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showToast('index.html ফাইলটি ডাউনলোড হয়েছে! এটি Netlify বা GitHub-এ আপলোড করুন।');
+        }
+
+        // Animated Bangla Number Counter on Scroll
+        function toBanglaNumber(num) {
+            const banglaDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+            return num.toString().replace(/\d/g, d => banglaDigits[d]);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const counters = document.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                let current = 0;
+                const increment = Math.ceil(target / 40);
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.textContent = toBanglaNumber(target) + '+';
+                        clearInterval(timer);
+                    } else {
+                        counter.textContent = toBanglaNumber(current);
+                    }
+                }, 35);
+            });
+        });
+    </script>
+</body>
+</html>
+```
